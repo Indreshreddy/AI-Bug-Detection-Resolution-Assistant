@@ -354,10 +354,16 @@ export default function App() {
 
     if (!response.ok) {
       if (response.status === 401) {
-        throw new Error(
-          'Session expired or authentication failed. Please log in again.'
-        );
-      }
+  if (response.url.includes('/api/auth/login')) {
+    throw new Error(
+      data.error || data.message || 'Invalid email or password.'
+    );
+  }
+
+  throw new Error(
+    'Session expired. Please log in again.'
+  );
+}
 
       if (response.status === 403) {
         throw new Error(
