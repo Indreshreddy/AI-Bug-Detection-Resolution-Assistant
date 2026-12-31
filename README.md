@@ -1,4 +1,9 @@
 # AI-Powered Software Bug Detection & Resolution Assistant
+## 🚀 Live Demo
+
+Try the deployed application:
+
+👉 [Open Live Demo](https://ai-bug-detection-assista.vercel.app/)
 
 An AI-assisted, full-stack software bug management and resolution platform built to support real-world collaboration between Admins, Testers, and Developers.
 
