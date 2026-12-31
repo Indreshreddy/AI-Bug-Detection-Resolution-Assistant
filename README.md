@@ -3,7 +3,7 @@
 
 Try the deployed application:
 
-👉 [Open Live Demo](https://ai-bug-detection-assista.vercel.app/)
+👉 [Open Live Demo](https://ai-bug-detection-resolution-assista.vercel.app/)
 
 An AI-assisted, full-stack software bug management and resolution platform built to support real-world collaboration between Admins, Testers, and Developers.
 
